@@ -1,0 +1,15 @@
+{
+  "authority_verification": "NOT_VERIFIED",
+  "ceremony": "NO_GO_UNCHANGED",
+  "errors": [
+    "NO_PRODUCTION_ISSUER_REGISTRY",
+    "NO_AUTHENTICATED_REVOCATION_RECEIPTS",
+    "NO_PRODUCTION_KEY_CUSTODY_OR_TRUST_ANCHOR"
+  ],
+  "issuer_count": 0,
+  "production": "BLOCKED_L0",
+  "production_effect": "NONE",
+  "revocation_receipt_count": 0,
+  "schema": "AuthorityIssuerRevocationLiveEvaluation/1",
+  "source": "No live issuer registry or authenticated revocation source is configured"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "AuthorityIssuerRevocationReceiptProof offline CI",
+  "version": 1,
+  "runtime": "Python standard library plus pre-existing OpenSSL CLI for synthetic tests",
+  "network": false,
+  "package_install": false,
+  "production_execution": false,
+  "deployment": false,
+  "commands": [
+    "python3 -m compileall -q cpp tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m cpp initialize",
+    "python3 -m cpp live-evaluate",
+    "python3 -m cpp simulate",
+    "python3 -m cpp verify-synthetic-receipts"
+  ],
+  "required_live_state": {
+    "issuer_count": 0,
+    "revocation_receipt_count": 0,
+    "authority_verification": "NOT_VERIFIED",
+    "ceremony": "NO_GO_UNCHANGED",
+    "production": "BLOCKED_L0"
+  },
+  "synthetic_simulation": {
+    "expected_decision": "AUTHORITY_REVOCATION_VERIFIED",
+    "production_effect": "NONE",
+    "ceremony_effect": "NONE"
+  }
+}

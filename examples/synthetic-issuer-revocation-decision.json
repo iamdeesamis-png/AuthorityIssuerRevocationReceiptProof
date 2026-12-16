@@ -1,0 +1,69 @@
+{
+  "live": {
+    "authority_verification": "NOT_VERIFIED",
+    "ceremony": "NO_GO_UNCHANGED",
+    "errors": [
+      "NO_PRODUCTION_ISSUER_REGISTRY",
+      "NO_AUTHENTICATED_REVOCATION_RECEIPTS",
+      "NO_PRODUCTION_KEY_CUSTODY_OR_TRUST_ANCHOR"
+    ],
+    "issuer_count": 0,
+    "production": "BLOCKED_L0",
+    "production_effect": "NONE",
+    "revocation_receipt_count": 0,
+    "schema": "AuthorityIssuerRevocationLiveEvaluation/1",
+    "source": "No live issuer registry or authenticated revocation source is configured"
+  },
+  "simulation": {
+    "ceremony_effect": "NONE",
+    "crl": {
+      "errors": [],
+      "freshness_window_seconds": 3600,
+      "production_assurance": false,
+      "signature_verified": true,
+      "source": "SIGNED_CRL",
+      "status": "GOOD",
+      "valid": true
+    },
+    "decision": "AUTHORITY_REVOCATION_VERIFIED",
+    "delegation": {
+      "depth": 1,
+      "effective_scope": [
+        "certificate.issue",
+        "certificate.revoke"
+      ],
+      "errors": [],
+      "root_reference": "ceef0e0dc26ce01f364ad36fcf62823e378205d05c3856e7235452cd68ac0a3a",
+      "valid": true
+    },
+    "issuer_registry": {
+      "errors": [],
+      "issuer_count": 2,
+      "valid": true
+    },
+    "issuer_signatures": {
+      "errors": [],
+      "production_assurance": false,
+      "valid": true
+    },
+    "ocsp": {
+      "errors": [],
+      "freshness_window_seconds": 300,
+      "production_assurance": false,
+      "signature_verified": true,
+      "source": "SIGNED_OCSP",
+      "status": "GOOD",
+      "valid": true
+    },
+    "production_effect": "NONE",
+    "production_trust": "BLOCKED_L0",
+    "receipt_chain": {
+      "entries": 2,
+      "head": "9dea9b5bdfe519a96bc7c9c0cf20f88417e6c457aca75d4daa005edd599c5bf1",
+      "valid": true
+    },
+    "schema": "SyntheticIssuerRevocationSimulation/1",
+    "synthetic": true,
+    "warning": "Synthetic-only local credentials and signed evidence. Not real issuer trust, production key custody, external revocation or ceremony authorization."
+  }
+}

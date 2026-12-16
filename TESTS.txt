@@ -1,0 +1,46 @@
+test_crl_effective_future_fails_closed (test_authority.AuthorityRevocationTests.test_crl_effective_future_fails_closed) ... ok
+test_crl_reason_code_invalid (test_authority.AuthorityRevocationTests.test_crl_reason_code_invalid) ... ok
+test_delegation_cycle_blocked (test_authority.AuthorityRevocationTests.test_delegation_cycle_blocked) ... ok
+test_delegation_depth_limit (test_authority.AuthorityRevocationTests.test_delegation_depth_limit) ... ok
+test_delegation_narrowing_pass (test_authority.AuthorityRevocationTests.test_delegation_narrowing_pass) ... ok
+test_duplicate_crl_certificate_entry_blocked (test_authority.AuthorityRevocationTests.test_duplicate_crl_certificate_entry_blocked) ... ok
+test_ecdsa_synthetic_signature_pass (test_authority.AuthorityRevocationTests.test_ecdsa_synthetic_signature_pass) ... ok
+test_ed25519_synthetic_signature_pass (test_authority.AuthorityRevocationTests.test_ed25519_synthetic_signature_pass) ... ok
+test_expired_issuer_certificate_blocked (test_authority.AuthorityRevocationTests.test_expired_issuer_certificate_blocked) ... ok
+test_expired_issuer_key_blocked (test_authority.AuthorityRevocationTests.test_expired_issuer_key_blocked) ... ok
+test_expired_issuer_key_cannot_sign_ocsp (test_authority.AuthorityRevocationTests.test_expired_issuer_key_cannot_sign_ocsp) ... ok
+test_forged_issuer_signature_blocked (test_authority.AuthorityRevocationTests.test_forged_issuer_signature_blocked) ... ok
+test_forged_signature_blocked (test_authority.AuthorityRevocationTests.test_forged_signature_blocked) ... ok
+test_fuzz_malformed_registry_shapes_fail_closed (test_authority.AuthorityRevocationTests.test_fuzz_malformed_registry_shapes_fail_closed) ... ok
+test_fuzz_revocation_payload_shapes_fail_closed (test_authority.AuthorityRevocationTests.test_fuzz_revocation_payload_shapes_fail_closed) ... ok
+test_good_ocsp_pass (test_authority.AuthorityRevocationTests.test_good_ocsp_pass) ... ok
+test_key_rotation_requires_distinct_key_and_reciprocal_link (test_authority.AuthorityRevocationTests.test_key_rotation_requires_distinct_key_and_reciprocal_link) ... ok
+test_live_exact_zero_and_blocked (test_authority.AuthorityRevocationTests.test_live_exact_zero_and_blocked) ... ok
+test_ocsp_nonce_mismatch_blocked (test_authority.AuthorityRevocationTests.test_ocsp_nonce_mismatch_blocked) ... ok
+test_ocsp_produced_at_stale (test_authority.AuthorityRevocationTests.test_ocsp_produced_at_stale) ... ok
+test_ocsp_revoked_fails_closed (test_authority.AuthorityRevocationTests.test_ocsp_revoked_fails_closed) ... ok
+test_ocsp_unknown_fails_closed (test_authority.AuthorityRevocationTests.test_ocsp_unknown_fails_closed) ... ok
+test_ocsp_wrong_certificate_blocked (test_authority.AuthorityRevocationTests.test_ocsp_wrong_certificate_blocked) ... ok
+test_openssl_provider_inventory (test_authority.AuthorityRevocationTests.test_openssl_provider_inventory) ... ok
+test_pii_rejected (test_authority.AuthorityRevocationTests.test_pii_rejected) ... ok
+test_receipt_chain_binds_repo35_and_revocation (test_authority.AuthorityRevocationTests.test_receipt_chain_binds_repo35_and_revocation) ... ok
+test_receipt_tamper_detected (test_authority.AuthorityRevocationTests.test_receipt_tamper_detected) ... ok
+test_registry_signatures_pass (test_authority.AuthorityRevocationTests.test_registry_signatures_pass) ... ok
+test_replayed_ocsp_blocked (test_authority.AuthorityRevocationTests.test_replayed_ocsp_blocked) ... ok
+test_revocation_receipt_replay_blocked (test_authority.AuthorityRevocationTests.test_revocation_receipt_replay_blocked) ... ok
+test_revoked_authority_blocked (test_authority.AuthorityRevocationTests.test_revoked_authority_blocked) ... ok
+test_revoked_issuer_cannot_sign_current_crl (test_authority.AuthorityRevocationTests.test_revoked_issuer_cannot_sign_current_crl) ... ok
+test_scope_escalation_blocked (test_authority.AuthorityRevocationTests.test_scope_escalation_blocked) ... ok
+test_stale_crl_blocked (test_authority.AuthorityRevocationTests.test_stale_crl_blocked) ... ok
+test_stale_ocsp_blocked (test_authority.AuthorityRevocationTests.test_stale_ocsp_blocked) ... ok
+test_supersession_must_be_reciprocal (test_authority.AuthorityRevocationTests.test_supersession_must_be_reciprocal) ... ok
+test_synthetic_full_simulation_pass (test_authority.AuthorityRevocationTests.test_synthetic_full_simulation_pass) ... ok
+test_unknown_provider_fails_closed (test_authority.AuthorityRevocationTests.test_unknown_provider_fails_closed) ... ok
+test_unknown_signature_algorithm_blocked (test_authority.AuthorityRevocationTests.test_unknown_signature_algorithm_blocked) ... ok
+test_wrong_key_signature_blocked (test_authority.AuthorityRevocationTests.test_wrong_key_signature_blocked) ... ok
+test_wrong_parent_key_blocked (test_authority.AuthorityRevocationTests.test_wrong_parent_key_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 1.332s
+
+OK
